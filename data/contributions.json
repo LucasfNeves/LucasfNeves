@@ -2,41 +2,6 @@
  "username": "LucasfNeves",
  "days": [
   {
-   "date": "2025-12-21",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-22",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-23",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-24",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-25",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-26",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-27",
-   "level": 0,
-   "count": 0
-  },
-  {
    "date": "2025-12-28",
    "level": 0,
    "count": 0
@@ -1853,13 +1818,18 @@
   },
   {
    "date": "2026-12-26",
+   "level": 1,
+   "count": 1
+  },
+  {
+   "date": "2026-12-27",
    "level": 0,
    "count": 0
   }
  ],
  "stats": {
-  "total": 1058,
-  "current_streak": 16,
+  "total": 1059,
+  "current_streak": 17,
   "longest_streak": 48,
   "best_day": {
    "date": "2026-01-15",
@@ -1878,7 +1848,7 @@
    "2026-09": 41,
    "2026-10": 90,
    "2026-11": 55,
-   "2026-12": 32
+   "2026-12": 33
   }
  }
 }
